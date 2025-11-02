@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Flexbox Pricing Table</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Sono", sans-serif;
+        background: #f5f5f5;
+        margin: 0;
+        height: 100vh;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .pricing-container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      .pricing-plan {
+        border-radius: 12px;
+        overflow: hidden;
+        flex: 1;
+        min-width: 250px;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+        transition: transform 0.2s ease;
+        background: white;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .pricing-plan:hover {
+        transform: translateY(-8px);
+      }
+
+      .plan-header {
+        padding: 20px;
+        color: white;
+      }
+
+      .basic .plan-header {
+        background: linear-gradient(135deg, #06beb6, #48b1bf);
+      }
+
+      .standard .plan-header {
+        background: linear-gradient(135deg, #4facfe, #00f2fe);
+      }
+
+      .premium .plan-header {
+        background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+      }
+
+      .plan-title {
+        font-size: 1.6rem;
+        font-weight: 700;
+        margin-bottom: 5px;
+      }
+
+      .plan-price {
+        font-size: 1.3rem;
+      }
+
+      .plan-body {
+        padding: 20px;
+        text-align: center;
+      }
+
+      .plan-features {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 20px;
+      }
+
+      .plan-features li {
+        margin: 8px 0;
+      }
+
+      .basic .plan-button {
+        background: #06beb6;
+      }
+      .basic .plan-button:hover {
+        background: #48b1bf;
+        color: #333;
+      }
+
+      .standard .plan-button {
+        background: #4facfe;
+      }
+      .standard .plan-button:hover {
+        background: #00c6ff;
+        color: #333;
+      }
+
+      .premium .plan-button {
+        background: #a18cd1;
+      }
+      .premium .plan-button:hover {
+        background: #fbc2eb;
+        color: #333;
+      }
+
+      .plan-button {
+        color: white;
+        border: none;
+        padding: 12px 24px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+
+      @media (max-width: 900px) {
+        .pricing-container {
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="pricing-container">
+      <div class="pricing-plan basic">
+        <div class="plan-header">
+          <div class="plan-title">Free</div>
+          <div class="plan-price">$0 / month</div>
+        </div>
+        <div class="plan-body">
+          <ul class="plan-features">
+            <li>✅ 10 Products</li>
+            <li>✅ 1 Email Account</li>
+            <li>✅ 1 GB Bandwidth</li>
+            <li>✅ 1 GB Storage</li>
+          </ul>
+          <button class="plan-button">Select</button>
+        </div>
+      </div>
+
+      <div class="pricing-plan standard">
+        <div class="plan-header">
+          <div class="plan-title">Basic</div>
+          <div class="plan-price">$39 / month</div>
+        </div>
+        <div class="plan-body">
+          <ul class="plan-features">
+            <li>✅ 1,000 Products</li>
+            <li>✅ 10 Email Accounts</li>
+            <li>✅ 5 GB Bandwidth</li>
+            <li>✅ 2 GB Storage</li>
+          </ul>
+          <button class="plan-button">Select</button>
+        </div>
+      </div>
+
+      <div class="pricing-plan premium">
+        <div class="plan-header">
+          <div class="plan-title">Premium</div>
+          <div class="plan-price">$129 / month</div>
+        </div>
+        <div class="plan-body">
+          <ul class="plan-features">
+            <li>✅ 10,000 Products</li>
+            <li>✅ 100 Email Accounts</li>
+            <li>✅ Unlimited Bandwidth</li>
+            <li>✅ 20 GB Storage</li>
+          </ul>
+          <button class="plan-button">Select</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
